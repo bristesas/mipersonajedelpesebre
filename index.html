@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi personaje del pesebre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav id="menu" class="menu" hidden aria-label="Para la fiesta de Navidad">
+    <strong>Para la fiesta de Navidad</strong>
+    <a id="todos" href="assets/personajes-del-pesebre.pdf" download="Personajes del Pesebre.pdf">⬇ Descargar todos</a>
+    <a id="imprimir" href="assets/personajes-del-pesebre.pdf" target="_blank" rel="noopener">🖨 Imprimir todos</a>
+  </nav>
+  <main>
+    <header>
+      <p class="estrella" aria-hidden="true">★</p>
+      <h1>Mi personaje del pesebre</h1>
+    </header>
+
+    <blockquote class="saludo">Hoy celebramos el nacimiento del Niño Jesús como una nueva oportunidad para mirar la vida con los ojos inocentes de un niño. Que su presencia entre en lo más profundo de tu corazón, transforme tu familia y te llene de amor para compartir con los demás. <strong>¡Que tengas una bendecida Navidad!</strong></blockquote>
+
+    <section id="ingreso" class="panel">
+      <img class="portada" src="assets/pesebre.jpg" alt="El nacimiento de Jesús en el establo">
+      <p>Entrá con tu nombre y tu mail para descubrir quién te toca ser en esta Navidad.</p>
+      <form id="form">
+        <label>Nombre <input id="nombre" required maxlength="80" autocomplete="name"></label>
+        <label>Mail <input id="email" type="email" required maxlength="120" autocomplete="email"></label>
+        <p class="nota">Guardamos tu nombre y mail para saber quiénes participaron.</p>
+        <button type="submit">Ir al establo</button>
+      </form>
+    </section>
+
+    <section id="establo" hidden>
+      <p id="pista">Tocá la puerta del establo</p>
+      <button id="puerta" type="button" aria-label="Abrir la puerta del establo">
+        <img src="assets/puerta.jpg" alt="">
+        <span class="vano">
+          <span class="interior"><img id="icono" alt=""><strong id="quien"></strong></span>
+          <span class="hoja izq"></span>
+          <span class="hoja der"></span>
+        </span>
+      </button>
+    </section>
+
+    <article id="meditacion" class="panel" hidden>
+      <p class="te-toco">TE TOCÓ</p>
+      <h2 id="titulo"></h2>
+      <div id="texto"></div>
+      <div class="acciones">
+        <a id="descargar" class="boton" download>Descargar mi meditación (PDF)</a>
+      </div>
+    </article>
+
+    <footer>Created by <a href="https://www.instagram.com/auren.estrategia/" target="_blank" rel="noopener">AUREN IA</a></footer>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="personajes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
